@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: rgb(243, 244, 243);">
+    
+    <H1 style="text-align: center;">
+        <strong style="background-color: violet;  width: 50px; color: blueviolet;">Event ragistration page</strong>
+    </H1>
+   
+    <form>
+        <fieldset>
+            <legend style="text-align: center;">
+                <strong style="color: blue;" >ragistration for Event</strong>
+            </legend>
+
+           <label for="name">Full Name:</label>
+           <input type="text" required> <br><br>
+           <label for="email">Email:</label>
+           <input type="email" required><br><br>
+           <label for="Event-Date">Event-Date</label>
+           <input type="date" required><br><br>
+
+           <p>Preferred session</p>
+           <input type="radio" name="Session" id="Morning" required>
+           <label for="Morning">Morning:</label><br>
+           <input type="radio" name="Session" id="Evening" required>
+           <label for="Evening">Evening:</label><br>
+
+           <input type="Checkbox" name="lunch" id="lunch">
+           <label for="lunch">Include Lunch:</label><br>
+
+           <input type="submit" >
+           
+        </fieldset>
+    </form>
+
+    <h3 style="color: blue; text-align: center;">Event Schedule</h3>
+    <center>
+    <table border="1" style="background-color: lightblue;">
+        <tr>
+            <th>Time</th>
+            <th>Activity</th>
+        </tr>
+        <tr>
+            <th>9:00 Am</th>
+            <th>Welcome & Registration</th>
+        </tr>
+        <tr>
+            <td>10:00 Am</td>
+              <td>Keynote speech</td>
+        </tr>
+         <tr>
+            <td>11:00 Am</td>
+            <td>Workshop: Innovation</td>
+         </tr>
+         <tr>
+            <td>12:00 Am</td>
+            <td>Lunch Break</td>
+         </tr>
+         <tr>
+            <td>2:00 Pm</td>
+            <td>Pannel discussion</td>
+         </tr>
+         <tr>
+            <td>4:00 Pm</td>
+            <td>Event Closing</td>
+         </tr>
+    </table>
+    </center>
+</body>
+</html>
